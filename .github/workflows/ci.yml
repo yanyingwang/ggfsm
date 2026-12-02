@@ -1,7 +1,8 @@
 name: bild-ghpage
 on:
   schedule:
-    - cron: '1 8 * * 1-5' # this is utc time, it is 20:30 in China.  20:30 <= 12:30 + 8
+    - cron: '1 16 * * 1-5' # this is utc time, it is 20:30 in China.  20:30 <= 12:30 + 8
+      timezone: 'Asia/Shanghai'
   push:
     branches:
       - "master"
@@ -16,10 +17,10 @@ jobs:
     name: main
     steps:
       - uses: actions/checkout@master
-      - uses: szenius/set-timezone@v1.0
+      - uses: szenius/set-timezone@v2.0
         with:
           timezoneLinux: "Asia/Shanghai"
-      - uses: Bogdanp/setup-racket@v1.5
+      - uses: Bogdanp/setup-racket@v1.16
         with:
           architecture: x64
           distribution: full # or minimal
@@ -45,7 +46,7 @@ jobs:
 
       - name: Deploy to GitHub Pages
         if: success()
-        uses: crazy-max/ghaction-github-pages@v2.1.2
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: gh-pages
           build_dir: public
