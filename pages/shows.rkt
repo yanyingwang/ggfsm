@@ -117,4 +117,4 @@
     (并
      (printf "股号：~a~n" 股号)
      (shows.html 股号)
-     (sleep 2)))
+     (sleep 5)))
