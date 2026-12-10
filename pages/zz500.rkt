@@ -1,8 +1,7 @@
-#lang racket/base
+#lang ming
 
 (require racket/format
          gregor
-         ming
          "../page-helper.rkt"
          "../zz500.rkt"
          "index-helper.rkt"

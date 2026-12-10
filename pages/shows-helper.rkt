@@ -1,7 +1,7 @@
-#lang racket/base
+#lang ming
 
 (require racket/format
-         ming ming/number ming/list
+         ming/number ming/list
          gregor
          "../64gua.rkt"
          "../plotly-helper.rkt"

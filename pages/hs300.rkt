@@ -1,8 +1,7 @@
-#lang racket/base
+#lang ming
 
 (require racket/format
          gregor
-         ming
          "../paths.rkt"
          "../page-helper.rkt"
          "../hs300.rkt"

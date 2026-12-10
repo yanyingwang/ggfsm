@@ -1,7 +1,7 @@
-#lang at-exp racket/base
+#lang at-exp ming
 
 (require racket/format
-         ming ming/number
+         ming/number
          gregor
          "8gua.rkt"
          "64gua.rkt"

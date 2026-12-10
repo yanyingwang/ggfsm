@@ -1,6 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming ming/list)
+(require ming/list)
 (provide hs1 hs2 hs3 hs300)
 
 

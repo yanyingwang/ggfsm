@@ -1,11 +1,11 @@
-#lang racket/base
+#lang ming
 
 (provide shows.html
          sleepy-shows.html)
 
 (require racket/format
          xml gregor
-         ming ming/list
+         ming/list
          "../paths.rkt"
          "../api.rkt"
          "../api-helper.rkt"

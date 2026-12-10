@@ -1,7 +1,6 @@
-#lang at-exp racket/base
+#lang at-exp ming
 
-(require ming
-         ming/number
+(require ming/number
          gregor json
          racket/format
          "gua-helper.rkt"

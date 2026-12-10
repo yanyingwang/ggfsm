@@ -1,8 +1,8 @@
-#lang at-exp racket/base
+#lang at-exp ming
 
 (require racket/format
          gregor xml
-         ming ming/kernel ming/number
+         ming/lambda ming/number
          "paths.rkt"
          "hs300.rkt"
          "zz500.rkt"
