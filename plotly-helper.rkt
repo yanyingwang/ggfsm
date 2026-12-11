@@ -1,4 +1,4 @@
-#lang at-exp ming
+#lang at-exp ming/base
 
 (require ming/number
          gregor json

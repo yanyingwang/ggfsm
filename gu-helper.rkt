@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (require "hs300.rkt"
          "zz500.rkt"

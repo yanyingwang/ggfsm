@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (require ming/list ming/string ming/number
          racket/format

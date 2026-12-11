@@ -1,4 +1,4 @@
-#lang at-exp ming
+#lang at-exp ming/base
 
 (require racket/runtime-path racket/format
          ming ming/number ming/string ming/list

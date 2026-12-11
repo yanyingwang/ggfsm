@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (require ming/list)
 (provide zz1 zz2 zz3 zz4 zz5 zz500)

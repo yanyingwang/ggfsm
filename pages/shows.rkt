@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (provide shows.html
          sleepy-shows.html)

@@ -1,6 +1,6 @@
 #!/usr/bin/env racket
 
-#lang ming
+#lang ming/base
 
 (require ming/list
          "suo.rkt"

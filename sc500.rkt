@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (require ming/list)
 (provide sc1 sc2 sc3 sc4 sc5 sc500)

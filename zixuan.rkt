@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (require ming ming/list racket/format)
 (provide zixuan 自选 自选句 自选股号 自选股名)

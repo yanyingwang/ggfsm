@@ -5,7 +5,7 @@
     "at-exp-lib"
     "gregor-lib"
     "csv-reading"
-    "https://github.com/yanyingwang/ming.git#20d8aeecdddd5a8822a412165d6e5afbd8798e48"
+    "https://github.com/yanyingwang/ming.git#d5bd1495f303b6aa52a3069b55aed1e682d3e03d"
     "https://github.com/yanyingwang/http-client.git"
     ))
 (define build-deps '("scribble-lib" "racket-doc" "rackunit-lib"))

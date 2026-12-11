@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (require ming/list)
 (provide hs1 hs2 hs3 hs300)

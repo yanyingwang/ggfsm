@@ -1,4 +1,4 @@
-#lang ming
+#lang ming/base
 
 (provide 八卦 八卦名符 八卦名二数)
 
