@@ -1,4 +1,4 @@
-#lang racket/base
+#lang ming
 
 (require http-client racket/format)
 (provide bark-xr ntfy)

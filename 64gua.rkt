@@ -1,7 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming
-         "8gua.rkt")
+(require "8gua.rkt")
 
 (provide 六十四卦 三十二阴卦 三十二阳卦 六十四卦名符)
 

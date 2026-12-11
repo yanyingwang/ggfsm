@@ -1,7 +1,6 @@
-#lang at-exp racket/base
+#lang at-exp ming
 
-(require ming
-         racket/format
+(require racket/format
          "8gua.rkt"
          "64gua.rkt")
 (provide 合成复卦 拆成单卦 之上单卦 之下单卦 化卦数/64 化卦数/8 化卦符/8 化卦符/64

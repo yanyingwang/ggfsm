@@ -1,8 +1,8 @@
 #!/usr/bin/env racket
 
-#lang racket/base
+#lang ming
 
-(require ming ming/list
+(require ming/list
          "suo.rkt"
          "pages/index.rkt"
          "pages/about.rkt"

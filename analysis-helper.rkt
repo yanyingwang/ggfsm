@@ -1,6 +1,6 @@
-#lang at-exp racket/base
+#lang at-exp ming
 
-(require ming ming/list ming/string ming/number
+(require ming/list ming/string ming/number
          racket/format
          "gua-helper.rkt"
          "8gua.rkt"

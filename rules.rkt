@@ -1,6 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming ming/list
+(require ming/list
          "rules-base.rkt")
 (provide Ts VPs Es Ds BOs Cs Bs Ss
          BSs WCs ;; RSKs

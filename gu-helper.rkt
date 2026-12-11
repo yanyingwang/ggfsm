@@ -1,4 +1,4 @@
-#lang racket/base
+#lang ming
 
 (require "hs300.rkt"
          "zz500.rkt"

@@ -1,6 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming ming/list ming/string ming/number
+(require ming/list ming/string ming/number
          racket/format
          gregor/period)
 (provide P V p v

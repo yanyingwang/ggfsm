@@ -1,7 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming
-         ming/number
+(require ming/number
          http-client
          )
 

@@ -1,6 +1,5 @@
-#lang racket/base
+#lang ming
 
-(require ming)
 (provide 八卦 八卦名符 八卦名二数)
 
 

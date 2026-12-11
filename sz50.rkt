@@ -1,6 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming ming/list)
+(require ming/list)
 (provide sz50 sz1 sz2)
 
 

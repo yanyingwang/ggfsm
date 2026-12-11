@@ -1,6 +1,6 @@
-#lang racket/base
+#lang ming
 
-(require ming ming/list ming/string
+(require ming/list ming/string
          racket/format
          "senders.rkt"
          "zixuan.rkt")
